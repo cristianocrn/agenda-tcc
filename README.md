@@ -1,13 +1,25 @@
+<div align="center">
+
+**UNICESUMAR — Universidade Cesumar**<br>
+Bacharelado em Engenharia de Software
+
 # Sistema de Agendamento de Serviços
 
-**Trabalho de Conclusão de Curso** · Autor: **Cristiano Nascimento**
+*Plataforma SaaS para gerenciamento de estabelecimentos e agendamento de serviços*
+
+**Trabalho de Conclusão de Curso II (TCC II)**<br>
+Cristiano Rocha Nascimento
 
 ![Java 17](https://img.shields.io/badge/Java-17-ED8B00?logo=openjdk&logoColor=white)
 ![Spring Boot 3.1.1](https://img.shields.io/badge/Spring%20Boot-3.1.1-6DB33F?logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)
 ![React Native 0.81](https://img.shields.io/badge/React%20Native-0.81-61DAFB?logo=react&logoColor=black)
 ![Expo 54](https://img.shields.io/badge/Expo-54-000020?logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+
+Maringá — PR · 2026
+
+</div>
 
 > **Aviso de propriedade intelectual.** Este repositório contém uma seleção de códigos-fonte originais e adaptados, diagramas e documentação técnica, disponibilizados para fins acadêmicos. A implementação integral do produto comercial não faz parte deste repositório.
 
@@ -149,6 +161,9 @@ Lista completa e considerações finais em [documentacao/13-consideracoes-finais
 
 ## Autoria
 
-**Cristiano Nascimento**
+**Cristiano Rocha Nascimento**
+
+Bacharelado em Engenharia de Software · UniCesumar — Universidade Cesumar · Maringá — PR<br>
+Trabalho de Conclusão de Curso II (TCC II) · 2026
 
 Todos os direitos reservados. Este repositório não adota licença de código aberto.

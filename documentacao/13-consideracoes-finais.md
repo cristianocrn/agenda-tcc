@@ -35,6 +35,11 @@ Sem compromisso de entrega, e apenas como direções técnicas:
 
 ## 13.4 Autoria
 
-Projeto e desenvolvimento: **Cristiano Nascimento**.
+Projeto e desenvolvimento: **Cristiano Rocha Nascimento**.
+
+- **Instituição:** UniCesumar — Universidade Cesumar, Maringá — PR
+- **Curso:** Bacharelado em Engenharia de Software
+- **Disciplina:** Trabalho de Conclusão de Curso II (TCC II)
+- **Ano:** 2026
 
 Anterior: [12. Testes](12-testes.md) · Próximo: [14. Telas](14-telas.md).
