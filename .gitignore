@@ -1,0 +1,34 @@
+# Segredos e configuração local — nunca publicar
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+google-services*.json
+credentials*.json
+secrets*
+
+# Dependências e artefatos de build
+node_modules/
+target/
+dist/
+build/
+.expo/
+*.log
+
+# Dados e bancos locais
+*.sql
+*.sqlite
+*.db
+*.dump
+*.bak
+
+# Configuração local de editores
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
